@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Expense Tracker</h1>
+    <input id="name" placeholder="รายการ" />
+    <input id="amount" type="number" placeholder="จำนวนเงิน">
+    
+    <select id="category">
+        <option>Food</option>
+        <option>Travel</option>
+        <option>Other</option>
+    </select>
+    
+    <button onclick="addExpense()">Add</button>
+    
+    <br>
+
+<button onclick="showAll()">All</button>
+<button onclick="showToday()">Today</button>
+
+<h3>Dashboard</h3>
+<p>Food: <span id="foodTotal">0</span></p>
+<p>Travel: <span id="travelTotal">0</span></p>
+<p>Other: <span id="otherTotal">0</span></p>
+
+    <h2>Total : <span id="total">0</span></h2>
+
+    <ul id="list"></ul>
+
+    <script src="script.js"></script>
+</body>
+</html>
